@@ -7,7 +7,6 @@ Built as a self-learning project, it uses Retrieval-Augmented Generation (RAG) t
 Under the hood, it includes some features like self-reflection (the AI double-checks its own answers) and different ways to find the best information in your documents.
 
 ## Features
-
 ### Document Processing
 
 - **Automatic Chunking**: Upload PDFs that are automatically split into manageable chunks with overlap
